@@ -642,6 +642,10 @@
       animation: float 5.2s ease-in-out infinite;
     }
 
+    html[data-theme="dark"] .floating-insight {
+      background: rgba(7, 11, 24, 0.78);
+    }
+
     .floating-insight strong {
       display: block;
       margin-top: 4px;
@@ -676,6 +680,10 @@
       animation: float 6s ease-in-out infinite reverse;
     }
 
+    html[data-theme="dark"] .floating-launch {
+      background: rgba(7, 11, 24, 0.78);
+    }
+
     .floating-launch span {
       width: 32px;
       height: 32px;
@@ -708,13 +716,7 @@
       50% { box-shadow: var(--shadow), 0 0 50px rgba(var(--primary-rgb), 0.22); }
     }
 
-    @keyframes card-shake {
-      0%, 100% { transform: translateY(-6px) scale(1.02) translateX(0); }
-      20% { transform: translateY(-6px) scale(1.02) translateX(-5px); }
-      40% { transform: translateY(-6px) scale(1.02) translateX(5px); }
-      60% { transform: translateY(-6px) scale(1.02) translateX(-3px); }
-      80% { transform: translateY(-6px) scale(1.02) translateX(3px); }
-    }
+
 
     @keyframes glow-pulse {
       0%, 100% { border-color: rgba(var(--primary-rgb), 0.25); }
@@ -915,6 +917,13 @@
       transition: 0.28s ease;
     }
 
+    .stat-card,
+    .project-card,
+    .contact-form {
+      position: relative;
+      overflow: hidden;
+    }
+
     .service-card::before,
     .value-card::before,
     .process-card::before,
@@ -927,16 +936,70 @@
       transition: 0.28s ease;
     }
 
+    .service-card::after,
+    .value-card::after,
+    .process-card::after,
+    .pricing-card::after,
+    .team-card::after,
+    .testimonial-card::after,
+    .project-card::after,
+    .stat-card::after,
+    .contact-form::after,
+    .faq-item::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--primary), transparent);
+      transform: translateX(-50%) scaleX(0);
+      transition: transform 0.4s ease;
+      pointer-events: none;
+    }
+
+    .service-card:hover::after,
+    .value-card:hover::after,
+    .process-card:hover::after,
+    .pricing-card:hover::after,
+    .team-card:hover::after,
+    .testimonial-card:hover::after,
+    .project-card:hover::after,
+    .stat-card:hover::after,
+    .contact-form:hover::after,
+    .faq-item:hover::after {
+      transform: translateX(-50%) scaleX(1);
+    }
+
+    .stat-card,
+    .service-card,
+    .value-card,
+    .process-card,
+    .pricing-card,
+    .team-card,
+    .testimonial-card,
+    .project-card,
+    .contact-form,
+    .faq-item {
+      transition:
+        transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+    }
+
+    .stat-card:hover,
     .service-card:hover,
     .value-card:hover,
     .process-card:hover,
     .pricing-card:hover,
     .team-card:hover,
     .testimonial-card:hover,
-    .project-card:hover {
+    .project-card:hover,
+    .contact-form:hover,
+    .faq-item:hover {
       transform: translateY(-8px) scale(1.02);
-      border-color: rgba(var(--primary-rgb), 0.5);
-      box-shadow: var(--shadow), 0 0 48px rgba(var(--primary-rgb), 0.1);
+      border-color: rgba(var(--primary-rgb), 0.55);
+      box-shadow: var(--shadow), 0 20px 80px rgba(var(--primary-rgb), 0.18);
     }
 
     .service-card:hover::before,
@@ -1431,12 +1494,15 @@
     }
 
     .service-detail-image {
-      min-height: 320px;
+      width: 100%;
+      height: 360px;
       border-radius: 26px;
       overflow: hidden;
+      align-self: center;
     }
 
     .service-detail-image img {
+      width: 100%;
       height: 100%;
       object-fit: cover;
       transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1751,6 +1817,7 @@
     }
 
     .faq-item {
+      position: relative;
       border-radius: 22px;
       overflow: hidden;
     }
@@ -1952,21 +2019,7 @@
       transform: translateY(0) scale(1);
     }
 
-    .stat-card:hover,
-    .service-card:hover,
-    .value-card:hover,
-    .process-card:hover,
-    .pricing-card:hover,
-    .team-card:hover,
-    .testimonial-card:hover,
-    .contact-form:hover,
-    .faq-item:hover {
-      animation: card-shake 0.5s ease-in-out;
-    }
 
-    .glass-card:hover:not(.business-content) {
-      animation: card-shake 0.5s ease-in-out;
-    }
 
     .reveal-left {
       opacity: 0;
