@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevSphere is a software engineering company building scalable apps, APIs, cloud systems and digital products." />
+  <title>DevSphere</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%2322e6a8'/><stop offset='100%25' stop-color='%23f59e0b'/></linearGradient></defs><polygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='url(%23g)'/><polygon points='16,6 24,10.5 24,20.5 16,25 8,20.5 8,10.5' fill='none' stroke='%2305110e' stroke-width='0.4' opacity='0.3'/><circle cx='16' cy='15.5' r='3' fill='%2305110e' opacity='0.7'/></svg>" />
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("nexus-theme") || "dark";
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="index.html" class="brand" aria-label="DevSphere Home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+        <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link active" data-route="home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-route="about">About</a></li>
+        <li><a href="services.html" class="nav-link" data-route="services">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-route="portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-link" data-route="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="contact.html" class="nav-cta" data-route="contact">Start Project</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <section class="page active" id="home" data-page="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">Engineering • Architecture • Cloud</span>
+            <h1>We build software that scales with your <span class="gradient-text">ambition.</span></h1>
+            <p class="lead">
+              DevSphere is a software engineering company that designs and develops custom applications, APIs,
+              cloud infrastructure and full-stack systems for startups, SaaS teams and growing businesses.
+            </p>
+
+            <div class="hero-actions">
+              <a href="contact.html" class="btn btn-primary" data-route="contact">Start Your Project →</a>
+              <a href="portfolio.html" class="btn btn-secondary" data-route="portfolio">View Our Work</a>
+            </div>
+          </div>
+
+          <div class="hero-showcase reveal delay-1">
+            <div class="showcase-frame">
+              <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Software engineering development workspace" />
+
+              <div class="dashboard-card">
+                <div class="dash-top">
+                  <span>System Performance</span>
+                  <span>Latency -42%</span>
+                </div>
+                <div class="dash-bars">
+                  <span style="--h: 46%"></span>
+                  <span style="--h: 78%"></span>
+                  <span style="--h: 58%"></span>
+                  <span style="--h: 88%"></span>
+                  <span style="--h: 72%"></span>
+                  <span style="--h: 96%"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-insight">
+              <span class="kicker" style="margin-bottom:0;">System Uptime</span>
+              <strong>99.9%</strong>
+              <p>Enterprise-grade cloud reliability across all deployments.</p>
+            </div>
+
+            <div class="floating-launch">
+              <span>⚙️</span>
+              <div>
+                <strong>Ready</strong>
+                <p>Full-stack with CI/CD pipeline deployed.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="client-strip">
+        <div class="container">
+          <div class="client-box reveal">
+            <p>Trusted by innovative startups, SaaS teams and enterprise brands worldwide.</p>
+            <div class="logos">
+              <span>Finova</span> <span>MedAI</span> <span>ScaleCart</span> <span>OpsFlow</span>
+              <span>BrightLab</span> <span>CloudSync</span> <span>NovaTech</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-card reveal">
+              <span class="stat-number" data-count="82" data-suffix="+">0</span>
+              <p>Digital projects delivered with premium presentation.</p>
+            </div>
+            <div class="stat-card reveal delay-1">
+              <span class="stat-number" data-count="41" data-suffix="%">0</span>
+              <p>Average conversion improvement for landing experiences.</p>
+            </div>
+            <div class="stat-card reveal delay-2">
+              <span class="stat-number" data-count="16" data-suffix="+">0</span>
+              <p>Industries served including SaaS, AI, ecommerce and fintech.</p>
+            </div>
+            <div class="stat-card reveal delay-3">
+              <span class="stat-number" data-count="4.9" data-decimals="1" data-suffix="/5">0</span>
+              <p>Client satisfaction rating for design quality and speed.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">What we build</span>
+            <h2>Full-stack software engineering for modern businesses.</h2>
+            <p>We design, build and deploy custom software systems — from RESTful APIs and cloud-native backends to responsive frontends and mobile applications.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="service-card reveal">
+              <div class="icon-bubble">⚙️</div>
+              <h3>Backend & API Development</h3>
+              <p>Scalable RESTful APIs, microservices, database design and server-side architecture using Node.js, Python and cloud services.</p>
+              <a href="services.html" class="card-link" data-route="services">Explore service →</a>
+            </article>
+
+            <article class="service-card reveal delay-1">
+              <div class="icon-bubble">📱</div>
+              <h3>Frontend & Mobile Apps</h3>
+              <p>Responsive web applications, cross-platform mobile apps and interactive dashboards built with React, Flutter and modern frameworks.</p>
+              <a href="services.html" class="card-link" data-route="services">Explore service →</a>
+            </article>
+
+            <article class="service-card reveal delay-2">
+              <div class="icon-bubble">☁️</div>
+              <h3>Cloud & DevOps</h3>
+              <p>AWS/GCP infrastructure, CI/CD pipelines, containerization with Docker, Kubernetes orchestration and automated deployments.</p>
+              <a href="services.html" class="card-link" data-route="services">Explore service →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Why DevSphere</span>
+            <h2>Engineering excellence that powers your product.</h2>
+          </div>
+
+          <div class="value-grid">
+            <article class="value-card reveal">
+              <div class="icon-bubble">🏗️</div>
+              <h3>Clean Architecture</h3>
+              <p>Every system is designed with separation of concerns, modular components and maintainable code that scales as your product grows.</p>
+            </article>
+
+            <article class="value-card reveal delay-1">
+              <div class="icon-bubble">⚡</div>
+              <h3>Performance Optimized</h3>
+              <p>We optimize database queries, API response times, frontend bundles and infrastructure to deliver blazing-fast experiences.</p>
+            </article>
+
+            <article class="value-card reveal delay-2">
+              <div class="icon-bubble">🔒</div>
+              <h3>Security First</h3>
+              <p>Authentication, authorization, data encryption and secure coding practices are built into every layer of the stack.</p>
+            </article>
+
+            <article class="value-card reveal delay-3">
+              <div class="icon-bubble">📐</div>
+              <h3>Scalable by Design</h3>
+              <p>From monolith to microservices, we build systems that handle growth — more users, more data, more features without rewrites.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section">
+        <div class="container business-panel">
+          <div class="business-image reveal">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=80" alt="Creative digital agency team working" />
+          </div>
+
+          <div class="business-content glass-card reveal delay-1">
+            <span class="kicker">Engineering Approach</span>
+            <h2>From concept to deployment — we own the full stack.</h2>
+            <p>Many teams struggle to turn product ideas into working software. DevSphere bridges the gap between design and engineering by delivering clean, tested and deployable code across the entire stack — from database schemas and API design to frontend interfaces and cloud infrastructure.</p>
+            <ul class="feature-list">
+              <li>Custom backend services with REST and GraphQL APIs.</li>
+              <li>Responsive web and mobile frontends built with modern frameworks.</li>
+              <li>Cloud-native deployment with CI/CD, monitoring and auto-scaling.</li>
+              <li>Clean code, documentation and version control throughout every project.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Our Process</span>
+            <h2>A disciplined engineering workflow from ideation to production.</h2>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card reveal">
+              <span class="process-number">01</span>
+              <h3>Requirements</h3>
+              <p>We analyze your product goals, system requirements, user stories and technical constraints.</p>
+            </article>
+
+            <article class="process-card reveal delay-1">
+              <span class="process-number">02</span>
+              <h3>Architecture</h3>
+              <p>We design system architecture, data models, API contracts and infrastructure planning.</p>
+            </article>
+
+            <article class="process-card reveal delay-2">
+              <span class="process-number">03</span>
+              <h3>Development</h3>
+              <p>We build with clean code, automated tests, code reviews and iterative sprints.</p>
+            </article>
+
+            <article class="process-card reveal delay-3">
+              <span class="process-number">04</span>
+              <h3>Deploy & Maintain</h3>
+              <p>We deploy to production, set up monitoring, CI/CD and provide ongoing maintenance.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Featured Projects</span>
+            <h2>Software systems built for performance and scale.</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="Fintech dashboard" />
+                <span class="project-name">FinovaPay</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>FinTech</span><span>API</span></div>
+                <h3>Digital wallet backend system</h3>
+                <p>Built scalable payment processing API with transaction engine, user auth and real-time ledger for a fintech startup.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal delay-1">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=80" alt="Healthcare AI project" />
+                <span class="project-name">MedAI Hub</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>AI</span><span>HealthTech</span></div>
+                <h3>AI-powered patient intake system</h3>
+                <p>Developed NLP-based patient intake pipeline with FHIR-compliant data storage and automated scheduling.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal delay-2">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80" alt="Ecommerce growth website" />
+                <span class="project-name">ScaleCart</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Ecommerce</span><span>Backend</span></div>
+                <h3>High-performance checkout engine</h3>
+                <p>Architected a distributed checkout system with inventory sync, payment gateway integration and order orchestration.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="center-btn reveal">
+            <a href="portfolio.html" class="btn btn-secondary" data-route="portfolio">See Full Portfolio</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Client Feedback</span>
+            <h2>What engineering teams and founders say about working with DevSphere.</h2>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p>"DevSphere built our entire payment infrastructure from scratch. The API design was clean, well-documented and production-ready on day one."</p>
+              <h4>Ahmed Khan</h4>
+              <span>CTO, FinovaPay</span>
+            </article>
+
+            <article class="testimonial-card reveal delay-1">
+              <p>"The engineering team at DevSphere understood our healthcare domain immediately. The FHIR integration and NLP pipeline saved us months of development."</p>
+              <h4>Mariam Shah</h4>
+              <span>VP Engineering, MedAI Hub</span>
+            </article>
+
+            <article class="testimonial-card reveal delay-2">
+              <p>"Our checkout system handles 10x the traffic now. DevSphere redesigned the architecture, improved latency by 60%, and the deployment was seamless."</p>
+              <h4>Daniel Morris</h4>
+              <span>Head of Product, ScaleCart</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-box reveal">
+            <span class="kicker">Start building</span>
+            <h2>Ready to turn your idea into production-ready software?</h2>
+            <p>Tell us about your project and our engineering team will help you plan the architecture, tech stack and development roadmap.</p>
+            <a href="contact.html" class="btn btn-primary" data-route="contact">Discuss Your Project →</a>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand" data-route="home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+          <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+        </a>
+        <p>A software engineering company building custom applications, APIs, cloud infrastructure and digital products for ambitious businesses.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Dribbble">dr</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html" data-route="home">Home</a>
+        <a href="about.html" data-route="about">About</a>
+        <a href="services.html" data-route="services">Services</a>
+        <a href="portfolio.html" data-route="portfolio">Portfolio</a>
+        <a href="contact.html" data-route="contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html" data-route="services">Backend Development</a>
+        <a href="services.html" data-route="services">Frontend & Mobile</a>
+        <a href="services.html" data-route="services">Cloud & DevOps</a>
+        <a href="services.html" data-route="services">API Architecture</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@nexus.dev">hello@nexus.dev</a>
+        <a href="tel:+923001234567">+92 300 1234567</a>
+        <span>Lahore, Pakistan</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> DevSphere. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>

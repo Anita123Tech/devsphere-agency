@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact DevSphere — start your software engineering project. Share your requirements and our team will help you plan the architecture, tech stack and roadmap." />
+  <title>DevSphere</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%2322e6a8'/><stop offset='100%25' stop-color='%23f59e0b'/></linearGradient></defs><polygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='url(%23g)'/><polygon points='16,6 24,10.5 24,20.5 16,25 8,20.5 8,10.5' fill='none' stroke='%2305110e' stroke-width='0.4' opacity='0.3'/><circle cx='16' cy='15.5' r='3' fill='%2305110e' opacity='0.7'/></svg>" />
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("nexus-theme") || "dark";
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="index.html" class="brand" aria-label="DevSphere Home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+        <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link" data-route="home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-route="about">About</a></li>
+        <li><a href="services.html" class="nav-link" data-route="services">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-route="portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-link active" data-route="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="contact.html" class="nav-cta" data-route="contact">Start Project</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <section class="page" id="contact" data-page="contact">
+      <section class="page-hero">
+        <div class="container">
+          <div class="reveal">
+            <span class="eyebrow">Contact Us</span>
+            <h1>Let's build something <span class="gradient-text">great</span> together.</h1>
+            <p class="lead">Share your project requirements and our engineering team will help you plan the architecture, tech stack and development roadmap.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-panel reveal">
+            <span class="kicker">Start a Conversation</span>
+            <h2>Tell us about your project.</h2>
+            <p>Whether you need a custom API, full-stack application, cloud migration, mobile app or system architecture design — we are ready to help.</p>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <span>📧</span>
+                <div><h4>Email</h4><a href="mailto:hello@nexus.dev">hello@nexus.dev</a></div>
+              </div>
+              <div class="contact-method">
+                <span>📞</span>
+                <div><h4>Phone</h4><a href="tel:+923001234567">+92 300 1234567</a></div>
+              </div>
+              <div class="contact-method">
+                <span>📍</span>
+                <div><h4>Location</h4><p>Lahore, Pakistan</p></div>
+              </div>
+              <div class="contact-method">
+                <span>⏰</span>
+                <div><h4>Office Hours</h4><small>Monday - Saturday, 10:00 AM - 7:00 PM</small></div>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form reveal delay-1" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your name" data-required />
+                <small class="error-message"></small>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com" data-required />
+                <small class="error-message"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service" data-required>
+                  <option value="">Select service</option>
+                  <option>Backend Development</option>
+                  <option>Frontend Development</option>
+                  <option>Mobile App Development</option>
+                  <option>Cloud &amp; DevOps</option>
+                  <option>API Architecture</option>
+                  <option>Full-Stack Development</option>
+                </select>
+                <small class="error-message"></small>
+              </div>
+              <div class="form-group">
+                <label for="budget">Budget Range</label>
+                <select id="budget" data-required>
+                  <option value="">Select budget</option>
+                  <option>$2,500 - $5,000</option>
+                  <option>$5,000 - $10,000</option>
+                  <option>$10,000 - $25,000</option>
+                  <option>$25,000+</option>
+                </select>
+                <small class="error-message"></small>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" placeholder="Tell us about your project..." data-required></textarea>
+              <small class="error-message"></small>
+            </div>
+            <button type="submit" class="btn btn-primary full">Send Project Brief →</button>
+          </form>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="map-card reveal">
+            <iframe title="DevSphere Location Map" src="https://maps.google.com/maps?q=31.5204,74.3587&amp;z=14&amp;output=embed&amp;hl=en"></iframe>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand" data-route="home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+          <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+        </a>
+        <p>A software engineering company building custom applications, APIs, cloud infrastructure and digital products for ambitious businesses.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Dribbble">dr</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html" data-route="home">Home</a>
+        <a href="about.html" data-route="about">About</a>
+        <a href="services.html" data-route="services">Services</a>
+        <a href="portfolio.html" data-route="portfolio">Portfolio</a>
+        <a href="contact.html" data-route="contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html" data-route="services">Backend Development</a>
+        <a href="services.html" data-route="services">Frontend & Mobile</a>
+        <a href="services.html" data-route="services">Cloud & DevOps</a>
+        <a href="services.html" data-route="services">API Architecture</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@nexus.dev">hello@nexus.dev</a>
+        <a href="tel:+923001234567">+92 300 1234567</a>
+        <span>Lahore, Pakistan</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> DevSphere. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>

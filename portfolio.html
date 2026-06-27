@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevSphere's portfolio — fintech, healthtech, ecommerce, SaaS and AI software engineering projects." />
+  <title>DevSphere</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%2322e6a8'/><stop offset='100%25' stop-color='%23f59e0b'/></linearGradient></defs><polygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='url(%23g)'/><polygon points='16,6 24,10.5 24,20.5 16,25 8,20.5 8,10.5' fill='none' stroke='%2305110e' stroke-width='0.4' opacity='0.3'/><circle cx='16' cy='15.5' r='3' fill='%2305110e' opacity='0.7'/></svg>" />
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("nexus-theme") || "dark";
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="index.html" class="brand" aria-label="DevSphere Home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+        <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link" data-route="home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-route="about">About</a></li>
+        <li><a href="services.html" class="nav-link" data-route="services">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link active" data-route="portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-link" data-route="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="contact.html" class="nav-cta" data-route="contact">Start Project</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <section class="page" id="portfolio" data-page="portfolio">
+      <section class="page-hero">
+        <div class="container">
+          <div class="reveal">
+            <span class="eyebrow">Portfolio</span>
+            <h1>Software systems engineered from <span class="gradient-text">concept to production</span>.</h1>
+            <p class="lead">A showcase of DevSphere projects spanning fintech, healthtech, ecommerce, SaaS and AI-powered platforms.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar reveal">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="software">Software</button>
+            <button class="filter-btn" data-filter="ai">AI</button>
+            <button class="filter-btn" data-filter="marketing">Marketing</button>
+            <button class="filter-btn" data-filter="ecommerce">Ecommerce</button>
+          </div>
+          <div class="portfolio-grid">
+            <article class="project-card case-card reveal" data-category="software">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80" alt="Software analytics dashboard" />
+                <span class="project-name">OpsFlow</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Software</span><span>SaaS</span></div>
+                <h3>Operations workflow engine</h3>
+                <p>Built a task orchestration backend with real-time event processing, role-based access and WebSocket notifications.</p>
+                <div class="metric-row"><div><strong>+46%</strong><small>Efficiency</small></div><div><strong>92%</strong><small>Uptime</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-1" data-category="ai">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1000&q=80" alt="AI technology project" />
+                <span class="project-name">SupportAI</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>AI</span><span>NLP</span></div>
+                <h3>AI-powered ticket classification</h3>
+                <p>Developed an NLP pipeline that auto-classifies support tickets, routes them to teams and suggests solutions.</p>
+                <div class="metric-row"><div><strong>-44%</strong><small>Resolution Time</small></div><div><strong>98%</strong><small>Accuracy</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-2" data-category="ecommerce">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=1000&q=80" alt="Ecommerce website" />
+                <span class="project-name">ScaleCart</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Ecommerce</span><span>Backend</span></div>
+                <h3>Distributed checkout system</h3>
+                <p>Architected a high-throughput checkout service with inventory sync, payment orchestration and order event streaming.</p>
+                <div class="metric-row"><div><strong>+29%</strong><small>Conversion</small></div><div><strong>60%</strong><small>Latency Reduction</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-3" data-category="software">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1000&q=80" alt="Software platform" />
+                <span class="project-name">BrightLaunch</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Software</span><span>API</span></div>
+                <h3>Campaign management API</h3>
+                <p>Designed and built a RESTful campaign management system with audience segmentation, analytics and A/B testing.</p>
+                <div class="metric-row"><div><strong>+63%</strong><small>Campaigns</small></div><div><strong>4.1x</strong><small>Throughput</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal" data-category="software">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=1000&q=80" alt="Fintech app" />
+                <span class="project-name">FinovaPay</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Software</span><span>FinTech</span></div>
+                <h3>Digital wallet backend</h3>
+                <p>Built payment processing engine with transaction ledger, user authentication and real-time balance management.</p>
+                <div class="metric-row"><div><strong>+41%</strong><small>Transactions</small></div><div><strong>2.8x</strong><small>Users</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-1" data-category="ai">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1000&q=80" alt="AI healthcare interface" />
+                <span class="project-name">MedAI Hub</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>AI</span><span>HealthTech</span></div>
+                <h3>NLP patient intake system</h3>
+                <p>Developed FHIR-compliant patient intake pipeline with natural language processing and automated scheduling.</p>
+                <div class="metric-row"><div><strong>-32%</strong><small>Admin Time</small></div><div><strong>+57%</strong><small>Engagement</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-2" data-category="ecommerce">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80" alt="Ecommerce growth" />
+                <span class="project-name">LuxeCart</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Ecommerce</span><span>Backend</span></div>
+                <h3>Luxury brand platform API</h3>
+                <p>Built a product catalog service with inventory management, pricing engine and multi-tenant data architecture.</p>
+                <div class="metric-row"><div><strong>+53%</strong><small>Revenue</small></div><div><strong>+38%</strong><small>AOV</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-3" data-category="software">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="SaaS platform" />
+                <span class="project-name">GrowthHive</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Software</span><span>SaaS</span></div>
+                <h3>Multi-tenant SaaS backend</h3>
+                <p>Designed a multi-tenant architecture with isolated data, rate limiting, billing integration and usage analytics.</p>
+                <div class="metric-row"><div><strong>+71%</strong><small>Customers</small></div><div><strong>3.2x</strong><small>Scale</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal" data-category="software">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Cloud infrastructure" />
+                <span class="project-name">CloudSync</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>DevOps</span><span>Cloud</span></div>
+                <h3>Cloud migration and CI/CD</h3>
+                <p>Migrated monolith to AWS ECS with Docker, set up GitHub Actions CI/CD, Terraform infrastructure and CloudWatch monitoring.</p>
+                <div class="metric-row"><div><strong>+64%</strong><small>Deployment Speed</small></div><div><strong>99.9%</strong><small>Uptime</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-1" data-category="ai">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1000&q=80" alt="AI analytics" />
+                <span class="project-name">PredictIQ</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>AI</span><span>Analytics</span></div>
+                <h3>Predictive analytics engine</h3>
+                <p>Built a data pipeline and ML inference service for demand forecasting with real-time dashboard and alerting.</p>
+                <div class="metric-row"><div><strong>+47%</strong><small>Accuracy</small></div><div><strong>8h</strong><small>Saved Weekly</small></div></div>
+              </div>
+            </article>
+            <article class="project-card case-card reveal delay-2" data-category="ecommerce">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1000&q=80" alt="DTC ecommerce" />
+                <span class="project-name">SokoMarket</span>
+              </div>
+              <div class="project-content">
+                <div class="project-tags"><span>Ecommerce</span><span>Backend</span></div>
+                <h3>Order management microservice</h3>
+                <p>Developed an event-driven order service with payment gateway abstraction, inventory sync and real-time status tracking.</p>
+                <div class="metric-row"><div><strong>+42%</strong><small>Orders</small></div><div><strong>2.1x</strong><small>Retention</small></div></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Client Testimonials</span>
+            <h2>What engineering leaders say about <span class="gradient-text">working with DevSphere</span>.</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p>"The OpsFlow backend that DevSphere built handled 50k concurrent users on day one. The architecture was clean and well-documented."</p>
+              <h4>Ahmed Khan</h4>
+              <span>CTO, FinovaPay</span>
+            </article>
+            <article class="testimonial-card reveal delay-1">
+              <p>"DevSphere engineered our entire ML pipeline. The inference service is production-grade and the monitoring setup saved us weeks of debugging."</p>
+              <h4>Mariam Shah</h4>
+              <span>VP Engineering, MedAI Hub</span>
+            </article>
+            <article class="testimonial-card reveal delay-2">
+              <p>"The CI/CD pipeline and infrastructure that DevSphere set up reduced our deployment time from hours to minutes. Game changer for our team."</p>
+              <h4>Daniel Morris</h4>
+              <span>Head of Product, ScaleCart</span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-box reveal">
+            <h2>Your product could be our next engineering success story.</h2>
+            <p>Share your project requirements and our team will design the architecture and development roadmap.</p>
+            <a href="contact.html" class="btn btn-primary" data-route="contact">Discuss Your Project →</a>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand" data-route="home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+          <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+        </a>
+        <p>A software engineering company building custom applications, APIs, cloud infrastructure and digital products for ambitious businesses.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Dribbble">dr</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html" data-route="home">Home</a>
+        <a href="about.html" data-route="about">About</a>
+        <a href="services.html" data-route="services">Services</a>
+        <a href="portfolio.html" data-route="portfolio">Portfolio</a>
+        <a href="contact.html" data-route="contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html" data-route="services">Backend Development</a>
+        <a href="services.html" data-route="services">Frontend & Mobile</a>
+        <a href="services.html" data-route="services">Cloud & DevOps</a>
+        <a href="services.html" data-route="services">API Architecture</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@nexus.dev">hello@nexus.dev</a>
+        <a href="tel:+923001234567">+92 300 1234567</a>
+        <span>Lahore, Pakistan</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> DevSphere. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>

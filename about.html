@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevSphere is a software engineering company building scalable apps, APIs, cloud systems and digital products." />
+  <title>DevSphere</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%2322e6a8'/><stop offset='100%25' stop-color='%23f59e0b'/></linearGradient></defs><polygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='url(%23g)'/><polygon points='16,6 24,10.5 24,20.5 16,25 8,20.5 8,10.5' fill='none' stroke='%2305110e' stroke-width='0.4' opacity='0.3'/><circle cx='16' cy='15.5' r='3' fill='%2305110e' opacity='0.7'/></svg>" />
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("nexus-theme") || "dark";
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="index.html" class="brand" aria-label="DevSphere Home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+        <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link" data-route="home">Home</a></li>
+        <li><a href="about.html" class="nav-link active" data-route="about">About</a></li>
+        <li><a href="services.html" class="nav-link" data-route="services">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-route="portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-link" data-route="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="contact.html" class="nav-cta" data-route="contact">Start Project</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <section class="page" id="about" data-page="about">
+      <section class="page-hero">
+        <div class="container">
+          <div class="reveal">
+            <span class="eyebrow">About DevSphere</span>
+            <h1>We engineer software that solves <span class="gradient-text">real problems</span> at scale.</h1>
+            <p class="lead">DevSphere is a software engineering company specializing in backend systems, API architecture, cloud infrastructure and full-stack application development.</p>
+          </div>
+          <div class="page-hero-image reveal delay-1">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1300&q=80" alt="DevSphere engineering team collaboration" />
+          </div>
+        </div>
+      </section>
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Our Story</span>
+            <h2>Founded in 2020, DevSphere started as a small engineering team building <span class="gradient-text">backend systems for startups</span>.</h2>
+            <p>What began with a single API project quickly grew into a full-stack software engineering company. We believed that early-stage startups and growing businesses deserved the same engineering quality that enterprise teams get — clean architecture, automated testing, proper CI/CD and production-grade infrastructure. Today we work with founders, engineering teams and product leaders across 16+ industries to design, build and deploy software that performs under real-world conditions.</p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card reveal"><span class="stat-number">82+</span><p>Digital projects delivered across fintech, health, ecommerce, SaaS and more.</p></div>
+            <div class="stat-card reveal delay-1"><span class="stat-number">4.9/5</span><p>Average client satisfaction rating — quality and speed are our benchmarks.</p></div>
+            <div class="stat-card reveal delay-2"><span class="stat-number">16+</span><p>Industries served with specialized UI, UX and frontend development expertise.</p></div>
+            <div class="stat-card reveal delay-3"><span class="stat-number">100%</span><p>Projects delivered on time with clear communication and milestone tracking.</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container split-grid">
+          <div class="reveal">
+            <span class="kicker">Our Mission</span>
+            <h2>Helping ambitious teams build software that is <span class="gradient-text">reliable, scalable and maintainable</span>.</h2>
+            <p>Our mission is to help startups, SaaS companies and growing businesses turn product ideas into working software — without technical debt, without shortcuts, without surprises.</p>
+            <p>We do not just write code. We design systems, document APIs, set up monitoring, automate deployments and ensure every project is built to last beyond the initial launch.</p>
+            <div class="mini-stats">
+              <div><strong>82+</strong><span>Projects</span></div>
+              <div><strong>16+</strong><span>Industries</span></div>
+              <div><strong>24h</strong><span>Support</span></div>
+            </div>
+          </div>
+          <div class="image-card reveal delay-1">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=80" alt="Digital agency meeting" />
+            <div class="image-note">
+              <strong>Built to last</strong>
+              <p>Every system is designed with clean architecture, automated testing and production-grade infrastructure.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Our Values</span>
+            <h2>Engineering principles that guide every project we ship.</h2>
+          </div>
+          <div class="grid-3">
+            <article class="value-card reveal">
+              <div class="icon-bubble">🧭</div>
+              <h3>Engineering Rigor</h3>
+              <p>Code reviews, automated testing, type safety and clean architecture are non-negotiable.</p>
+            </article>
+            <article class="value-card reveal delay-1">
+              <div class="icon-bubble">💎</div>
+              <h3>Practical Simplicity</h3>
+              <p>We avoid over-engineering. Every abstraction, library and pattern earns its place.</p>
+            </article>
+            <article class="value-card reveal delay-2">
+              <div class="icon-bubble">⚡</div>
+              <h3>Delivery Velocity</h3>
+              <p>Iterative sprints, continuous deployment and clear communication keep projects moving fast.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">How We Work</span>
+            <h2>Disciplined engineering workflow from spec to deployment.</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <div class="timeline-dot">01</div>
+              <div class="timeline-content">
+                <h3>Requirements & Spec</h3>
+                <p>We define system requirements, user stories, data models, API contracts and technical constraints.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal delay-1">
+              <div class="timeline-dot">02</div>
+              <div class="timeline-content">
+                <h3>Architecture & Design</h3>
+                <p>We design the system architecture, choose the tech stack, plan the database and infrastructure.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal delay-2">
+              <div class="timeline-dot">03</div>
+              <div class="timeline-content">
+                <h3>Development & Testing</h3>
+                <p>We build with clean code, automated unit/integration tests, code reviews and iterative sprints.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal delay-3">
+              <div class="timeline-dot">04</div>
+              <div class="timeline-content">
+                <h3>Deploy & Monitor</h3>
+                <p>We deploy to production, set up CI/CD pipelines, monitoring, logging and ongoing maintenance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-head center reveal">
+            <span class="kicker">Team</span>
+            <h2>Small engineering team, enterprise-level delivery.</h2>
+          </div>
+          <div class="team-grid">
+            <article class="team-card reveal">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="Ali Raza" />
+              <h3>Ali Raza</h3>
+              <p>Principal Engineer</p>
+              <span>System Architecture</span>
+            </article>
+            <article class="team-card reveal delay-1">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="Sara Malik" />
+              <h3>Sara Malik</h3>
+              <p>Backend Engineer</p>
+              <span>APIs & Databases</span>
+            </article>
+            <article class="team-card reveal delay-2">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="Hamza Zain" />
+              <h3>Hamza Zain</h3>
+              <p>Frontend Engineer</p>
+              <span>React & Mobile</span>
+            </article>
+            <article class="team-card reveal delay-3">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80" alt="Noor Yusuf" />
+              <h3>Noor Yusuf</h3>
+              <p>DevOps Engineer</p>
+              <span>Cloud & CI/CD</span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-box reveal">
+            <h2>Ready to build software that scales with your business?</h2>
+            <p>Let DevSphere engineer a reliable, performant and maintainable system for your product.</p>
+            <a href="contact.html" class="btn btn-primary" data-route="contact">Talk to Our Team →</a>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand" data-route="home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,1 26,7.5 26,20.5 14,27 2,20.5 2,7.5" stroke="#05130f" stroke-width="1.8" fill="none" />
+            <polygon points="14,5 23,10 23,19 14,24 5,19 5,10" stroke="#05130f" stroke-width="1.2" fill="none" opacity="0.5" />
+            <circle cx="14" cy="14.5" r="4" fill="#05130f" />
+          </svg>
+        </span>
+          <span class="brand-text"><span class="dev-logo">Dev</span><span class="gradient-text">Sphere</span></span>
+        </a>
+        <p>A software engineering company building custom applications, APIs, cloud infrastructure and digital products for ambitious businesses.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Dribbble">dr</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html" data-route="home">Home</a>
+        <a href="about.html" data-route="about">About</a>
+        <a href="services.html" data-route="services">Services</a>
+        <a href="portfolio.html" data-route="portfolio">Portfolio</a>
+        <a href="contact.html" data-route="contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html" data-route="services">Backend Development</a>
+        <a href="services.html" data-route="services">Frontend & Mobile</a>
+        <a href="services.html" data-route="services">Cloud & DevOps</a>
+        <a href="services.html" data-route="services">API Architecture</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@nexus.dev">hello@nexus.dev</a>
+        <a href="tel:+923001234567">+92 300 1234567</a>
+        <span>Lahore, Pakistan</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> DevSphere. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
